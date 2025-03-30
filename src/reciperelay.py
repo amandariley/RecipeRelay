@@ -28,6 +28,7 @@ def main():
     ap.add_argument('--tag', help='filter by tag')
     ap.add_argument('--list', action='store_true', help='print shopping list')
     ap.add_argument('--json', action='store_true', help='output JSON')
+    ap.add_argument('--version', action='store_true', help='print version')
     args = ap.parse_args()
 
     rs = load_recipes()
