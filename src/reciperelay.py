@@ -32,6 +32,9 @@ def main():
     args = ap.parse_args()
 
     rs = load_recipes()
+    if args.version:
+        print(__version__)
+        sys.exit(0)
     r = pick_random(rs, args.tag)
     if args.list:
         out = {'shopping_list': shopping_list(r)}
