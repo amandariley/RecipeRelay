@@ -1,0 +1,3 @@
+- Keep recipes small and focused
+- Prefer metric units
+- Avoid exotic dependencies
