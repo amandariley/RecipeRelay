@@ -49,7 +49,7 @@ def main():
         else:
             print(r.get('title', 'Untitled'))
             print('tags:', ', '.join(r.get('tags') or []))
-            print('ingredients:')
+            print('ingredients (qty):')
             for ing in (r.get('ingredients') or []):
                 for k, v in ing.items():
                     print(f"  - {k}: {v}")
